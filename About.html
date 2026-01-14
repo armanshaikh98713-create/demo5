@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <section class=" sub-header">
+        <nav>
+            <a href="index.html"><img src="logo.png" alt=""></a>
+            <div class="nav-links" id="navlinks">
+                <i id="nav-id" class="fa-regular fa-circle-xmark" onclick="hidemenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html.html">COURSE</a></li>
+                    <li><a href="blog.html.html">BLOG</a></li>
+                    <li><a href="contact.html.html">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <i id="nav-id" class="fa-solid fa-bars" onclick="showmenu()"></i>
+        </nav>
+
+       <h1>About US</h1>
+
+    </section>
+    <!-- ----------------about us content---------------->
+     <section class="about-us">
+        <div class="row">
+            <div class="about-col" >    
+            <h1>We are the world's largest University</h1>
+            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perspiciatis repellat dignissimos neque ullam aliquam voluptas corporis soluta, nisi architecto labore sapiente earum, dolorum dolore! Voluptatem repellat dolore dolorem a veritatis!</p>
+            <a href="" class="hero-btn  red-btn ">EXPLORE NOW</a>
+            </div>
+            <div class="about-col" >
+                <img src="about.jpg" alt="">
+            </div>
+
+        </div>
+
+     </section>
+
+    <!-- footer -->
+    <section class="footer">
+        <h4>About us</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?<br>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?
+        </p>
+        <div class="icons">
+            <i class=" fa fa-brands fa-facebook"></i>
+            <i class=" fa fa-brands fa-twitter"></i>
+            <i class=" fa fa-brands fa-instagram"></i>
+            <i class=" fa fa-brands fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa-regular fa-heart"></i>By Arman</p>
+
+    </section>
+
+
+
+
+    <script>
+        var navlinks = document.getElementById("navlinks");
+
+        function showmenu() {
+            navlinks.style.right = "0"
+        }
+
+        function hidemenu() {
+            navlinks.style.right = "-200px"
+        }
+    </script>
+</body>
+
+</html>

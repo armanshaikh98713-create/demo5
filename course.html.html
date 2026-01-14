@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+</head>
+
+<body>
+
+    <section class=" sub-header">
+        <nav>
+            <a href="index.html"><img src="logo.png" alt=""></a>
+            <div class="nav-links" id="navlinks">
+                <i id="nav-id" class="fa-regular fa-circle-xmark" onclick="hidemenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="About.html">ABOUT</a></li>
+                    <li><a href="course.html.html">COURSE</a></li>
+                    <li><a href="blog.html.html">BLOG</a></li>
+                    <li><a href="contact.html.html">CONTACT</a></li>
+                </ul>
+            </div>
+
+            <i id="nav-id" class="fa-solid fa-bars" onclick="showmenu()"></i>
+        </nav>
+
+       <h1>Our Course</h1>
+       <section class="course">
+        <h1>Courses we offer</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expl</p>
+
+        <div class="row">
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Sed necessitatibus, pariatur iste quibusdam
+                    ipsa blanditiis magni praesentium saepe, quae adipisci beatae voluptas repellendus esse cumque
+                    veritatis vero iusto alias impedit!</p>
+            </div>
+            <div class="course-col">
+                <h3>Degree</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Distinctio iste laboriosam necessitatibus
+                    blanditiis omnis, magni illum quas, atque fugiat, natus laborum? Esse sed adipisci sit nobis ad ipsa
+                    consectetur reprehenderit?</p>
+            </div>
+            <div class="course-col">
+                <h3>Intermediate</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Hic aliquid reiciendis totam distinctio
+                    animi nam odit deleniti eum fuga temporibus? Dolor accusantium repellendus rem ex, culpa facere
+                    dolorem tempore veritatis?</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ------------------------facilities-------------------------- -->
+    <section class="Facilites">
+        <h1>Our Facilites</h1>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expl</p>
+
+        <div class="row">
+            <div class="facilities-col">
+                <img src="library.png" alt="">
+                <h3>World class library</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expl</p>
+            </div>
+
+
+            <div class="facilities-col">
+                <img src="basketball.png" alt="">
+                <h3>Largest Play Ground</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expl</p>
+            </div>
+
+            <div class="facilities-col">
+                <img src="cafeteria.png" alt="">
+                <h3>Tasty and Healthy Food</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Expl</p>
+            </div>
+        </div>
+
+    </section>
+   
+
+    <!-- footer -->
+    <section class="footer">
+        <h4>About us</h4>
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?<br>
+            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Esse, eum?
+        </p>
+        <div class="icons">
+            <i class=" fa fa-brands fa-facebook"></i>
+            <i class=" fa fa-brands fa-twitter"></i>
+            <i class=" fa fa-brands fa-instagram"></i>
+            <i class=" fa fa-brands fa-linkedin"></i>
+        </div>
+        <p>Made with <i class="fa-regular fa-heart"></i>By Arman</p>
+
+    </section>
+
+
+
+
+    <script>
+        var navlinks = document.getElementById("navlinks");
+
+        function showmenu() {
+            navlinks.style.right = "0"
+        }
+
+        function hidemenu() {
+            navlinks.style.right = "-200px"
+        }
+    </script>
+</body>
+
+</html>
